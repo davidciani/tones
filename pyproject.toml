@@ -1,0 +1,23 @@
+[project]
+name = "tones"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "David Ciani", email = "dciani@davidciani.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "bitstring>=4.3.1",
+    "matplotlib>=3.10.1",
+    "numpy>=2.2.4",
+    "scipy>=1.15.2",
+    "simpleaudio>=1.0.4",
+]
+
+[project.scripts]
+tones = "tones:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
